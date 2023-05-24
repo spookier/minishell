@@ -6,7 +6,7 @@
 /*   By: yhwang <yhwang@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2023/05/24 16:26:34 by yhwang            #+#    #+#             */
-/*   Updated: 2023/05/24 19:17:37 by yhwang           ###   ########.fr       */
+/*   Updated: 2023/05/24 20:51:12 by yhwang           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,7 +33,7 @@ void	signal_handler(int signo)
 	}
 }
 
-void	ft_signal(void)
+void	signal_detect(void)
 {
 	signal(SIGINT, signal_handler);
 	signal(SIGQUIT, signal_handler);
